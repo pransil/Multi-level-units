@@ -30,12 +30,12 @@ matters: `0001 -> 1` but `1000 -> 8`. With weights `[8, 4, 2, 1]` and bias `0` t
 import torch
 from multi_level_units.units.binary_encoder import BinaryEncoder, train_to_table
 
-be = BinaryEncoder(4)                       # fixed weights [8, 4, 2, 1], bias 0
-be(torch.tensor([0., 0., 1., 1.]))          # tensor(3.)
+be = BinaryEncoder(4)  # fixed weights [8, 4, 2, 1], bias 0
+be(torch.tensor([0.0, 0.0, 1.0, 1.0]))  # tensor(3.)
 
 be = BinaryEncoder(4, learnable=True, init="random", seed=0)
-train_to_table(be)                          # Adam on MSE over the 16 rows
-be.weight                                   # -> ~[8, 4, 2, 1]
+train_to_table(be)  # Adam on MSE over the 16 rows
+be.weight  # -> ~[8, 4, 2, 1]
 ```
 
 - `n_bits` sets the width (default 4).
