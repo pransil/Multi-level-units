@@ -67,6 +67,25 @@ bp(torch.tensor([1.0, 2.0, 2.0]))  # inputs sum to 5: tensor(1.)
 - The unit sums its inputs over the last dimension; to feed it one number, give it shape `(..., 1)`.
 - The range and `p` are fixed, not learned. `low < high` and `p > 0` are required (`ValueError` otherwise).
 
+## One-hot decoder (BE -> 16 BPs)
+
+`multi_level_units/networks/one_hot_decoder.py`
+
+![One-hot decoder diagram](docs/one_hot_decoder.svg)
+
+A 4-bit BE turns the bits into s = 0..15, and that number goes to 16 BP units. BP k covers the
+range k-0.5..k+0.5, so input code k gives y_k = 1. Its two neighbours get 2^-8 (about 0.004), and
+every other output is below 1e-19. Thresholding at 0.5, or taking the argmax, gives an exact
+one-hot for all 16 inputs (`tests/test_one_hot_decoder.py`).
+
+```python
+import torch
+from multi_level_units.networks.one_hot_decoder import OneHotDecoder
+
+net = OneHotDecoder(4)
+net(torch.tensor([1.0, 0.0, 1.0, 1.0])).argmax()  # tensor(11)
+```
+
 ## Commands
 
 ```bash
