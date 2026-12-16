@@ -97,9 +97,16 @@ MC[n] (16 memory units, MUs, per column), where n is the input's position in the
 Input 0 (BP0 = 1) starts a new sequence and clears every MC. A sequence detector (SD) has one
 connection per step, from MU row v of MC n, and fires when all its connected MUs are 1.
 
+Each SD also has one inhibiting connection from the column after its last value, so it turns off
+when a longer sequence carries on past it. An SD is open while its sequence arrives and closed
+once that sequence ends (next 0, or MC19 filled).
+
 Learning after each input: if an SD's sequence starts with the current one, nothing changes; else
-the SD (longest, if several) whose sequence is the current one minus its last value gets one more
-connection; else a new SD is created. Inputs past MC19 are ignored until the next 0.
+the SD (longest, if several) whose sequence is the current one minus its last value is extended
+if open, or copied with one more connection if closed; else a new SD is created. When a sequence
+ends without an SD of its own (a prefix of a longer one), it gets a new closed SD. So a prefix
+(0,3,7) and the longer sequence (0,3,7,12,15) each get their own SD. Inputs past MC19 are ignored
+until the next 0. Result on a 12-sequence test stream: `docs/six_sequence_result.svg`.
 
 ```python
 from multi_level_units.networks.sequence_memory import SequenceMemory, bits
@@ -108,7 +115,7 @@ sm = SequenceMemory()
 for seq in ([0, 1, 2], [0, 1, 2, 3], [0, 8, 3, 6, 2, 11]):
     for v in seq:
         out = sm.step(bits(v))
-[sd.sequence for sd in sm.sds]  # [[0, 1, 2, 3], [0, 8, 3, 6, 2, 11]]
+[sd.sequence for sd in sm.sds]  # [[0, 1, 2], [0, 1, 2, 3], [0, 8, 3, 6, 2, 11]]
 ```
 
 ## Commands

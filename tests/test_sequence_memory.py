@@ -60,6 +60,7 @@ def test_inputs_past_last_column_are_ignored():
     feed(sm, [0, 1, 2, 3, 4])
     assert sm.sequence == [0, 1, 2]
     assert [sd.sequence for sd in sm.sds] == [[0, 1, 2]]
+    assert sm.sds[0].inhibit_col is None  # nothing after the last column
 
 
 def test_first_sequence_grows_one_sd():
@@ -69,12 +70,47 @@ def test_first_sequence_grows_one_sd():
     assert sm.sds[0].connections == [(0, 0), (1, 1), (2, 2)]
 
 
-def test_users_example_sd_for_012_becomes_0123():
+def test_open_sd_grows_while_its_sequence_arrives():
+    """While 0,1,2,3 arrives the first time, its SD goes 0 -> 0,1 -> 0,1,2 -> 0,1,2,3."""
+    sm = SequenceMemory()
+    seen = []
+    for v in [0, 1, 2, 3]:
+        sm.step(bits(v))
+        seen.append([sd.sequence for sd in sm.sds])
+    assert seen == [[[0]], [[0, 1]], [[0, 1, 2]], [[0, 1, 2, 3]]]
+    assert not sm.sds[0].closed
+
+
+def test_sd_closes_when_next_sequence_starts():
+    sm = SequenceMemory()
+    feed(sm, [0, 1, 2])
+    assert not sm.sds[0].closed
+    sm.step(bits(0))
+    assert sm.sds[0].closed
+
+
+def test_closed_sd_is_not_extended_a_new_sd_is_made():
+    """0,1,2 ended, so 0,1,2,3 gets its own SD; the SD for 0,1,2 is kept."""
     sm = SequenceMemory()
     feed(sm, [0, 1, 2])
     feed(sm, [0, 1, 2, 3])
-    assert len(sm.sds) == 1
-    assert sm.sds[0].sequence == [0, 1, 2, 3]
+    assert [sd.sequence for sd in sm.sds] == [[0, 1, 2], [0, 1, 2, 3]]
+
+
+def test_shorter_sequence_after_longer_gets_its_own_sd():
+    """0,1,2 is a prefix of the known 0,1,2,3; when it ends, it gets an SD of its own."""
+    sm = SequenceMemory()
+    feed(sm, [0, 1, 2, 3])
+    feed(sm, [0, 1, 2])
+    assert [sd.sequence for sd in sm.sds] == [[0, 1, 2, 3]]  # not ended yet
+    sm.step(bits(0))
+    assert [sd.sequence for sd in sm.sds] == [[0, 1, 2, 3], [0, 1, 2]]
+
+
+def test_sequence_ends_when_last_column_fills():
+    sm = SequenceMemory(n_cols=3)
+    feed(sm, [0, 1, 2])
+    assert sm.sds[0].closed
 
 
 def test_new_sd_when_no_sd_can_be_extended():
@@ -109,7 +145,7 @@ def test_extends_the_sd_that_ends_where_the_sequence_does():
     feed(sm, [0, 1])
     feed(sm, [0, 2, 4])  # SDs: [0,1], [0,2,4]
     feed(sm, [0, 2, 4, 6])
-    assert [sd.sequence for sd in sm.sds] == [[0, 1], [0, 2, 4, 6]]
+    assert [sd.sequence for sd in sm.sds] == [[0, 1], [0, 2, 4], [0, 2, 4, 6]]
 
 
 def test_sd_fires_for_its_sequence_only():
@@ -122,14 +158,17 @@ def test_sd_fires_for_its_sequence_only():
     assert out[0] < 0.1 and out[1] > 0.9
 
 
-def test_extended_sd_no_longer_fires_for_prefix():
-    """User's choice: once 0,1,2 becomes 0,1,2,3, nothing fires for 0,1,2 alone."""
-    sm = SequenceMemory(learn=True)
+def test_prefix_sd_turns_off_when_longer_sequence_continues():
+    """Inhibiting connection: the SD for 0,1,2 is off once a value lands in MC3."""
+    sm = SequenceMemory()
     feed(sm, [0, 1, 2])
     feed(sm, [0, 1, 2, 3])
     sm.learn = False
+    assert sm.sds[0].inhibit_col == 3
     out = feed(sm, [0, 1, 2])
-    assert out.max() < 0.1
+    assert out[0] > 0.9 and out[1] < 0.1  # SD 0,1,2 on (it can't know more may come)
+    out = sm.step(bits(3))
+    assert out[0] < 0.1 and out[1] > 0.9  # now only SD 0,1,2,3
 
 
 def test_learning_off_changes_nothing():
@@ -157,16 +196,25 @@ STREAM = [U1, SHORT, U2, U1, LONG, U3, SHORT, U2, U4, LONG, U3, U1]
 def test_six_sequence_stream_assigns_each_sd_once():
     sm = SequenceMemory()
     feed(sm, [v for seq in STREAM for v in seq])
-    # SHORT came first, so its SD was later extended into LONG: 5 SDs, no duplicates.
-    assert [sd.sequence for sd in sm.sds] == [U1, LONG, U2, U3, U4]
+    # Six different sequences, six SDs, in order of first appearance; repeats add nothing.
+    assert [sd.sequence for sd in sm.sds] == [U1, SHORT, U2, LONG, U3, U4]
 
 
 def test_six_sequence_stream_each_sd_fires_for_its_own_sequence():
     sm = SequenceMemory()
     feed(sm, [v for seq in STREAM for v in seq])
     sm.learn = False
-    for i, seq in enumerate([U1, LONG, U2, U3, U4]):
+    for i, seq in enumerate([U1, SHORT, U2, LONG, U3, U4]):
         out = feed(sm, seq)
         assert out[i] > 0.9
         assert (out[torch.arange(len(out)) != i] < 0.1).all()
-    assert feed(sm, SHORT).max() < 0.1  # prefix absorbed into LONG's SD (user's choice)
+
+
+def test_six_sequence_stream_long_before_short():
+    """Same sequences, LONG first: SHORT still gets its own SD when it ends."""
+    sm = SequenceMemory()
+    feed(sm, [v for seq in [LONG, U1, SHORT, U2, LONG, SHORT, U3, U4] for v in seq])
+    sm.step(bits(0))  # end the last sequence
+    assert sorted(map(tuple, (sd.sequence for sd in sm.sds))) == sorted(
+        map(tuple, [LONG, U1, SHORT, U2, U3, U4])
+    )
