@@ -1,7 +1,7 @@
 """Band-pass (BP): output near 1 when the summed input is in [low, high], near 0 otherwise.
 
-Shape: generalized bell, y = 1 / (1 + |(s - c) / a|^(2p)), with c = (low + high) / 2,
-a = (high - low) / 2 and p = 3 by default, where s is the sum of the inputs.
+Shape: generalized normal bell scaled to cross 0.5 at the edges, y = 2^(-|(s - c) / a|^p), with
+c = (low + high) / 2, a = (high - low) / 2 and p = 3 by default, where s is the sum of the inputs.
 """
 
 from __future__ import annotations
@@ -15,9 +15,9 @@ from multi_level_units.units.band_pass import BandPass, generalized_bell
 def test_formula_matches_hand_computed_values():
     s = torch.tensor([5.0, 7.0, 3.0, 9.0, 1.0])
     y = generalized_bell(s, center=5.0, half_width=2.0, p=3)
-    # s=5: centre -> 1. s=7, 3: edges -> 1/(1+1) = 0.5. s=9, 1: |z|=2 -> 1/(1+2^6) = 1/65.
-    expected = torch.tensor([1.0, 0.5, 0.5, 1 / 65, 1 / 65])
-    assert torch.allclose(y, expected, atol=1e-7)
+    # s=5: centre -> 1. s=7, 3: edges, |z|=1 -> 2^-1 = 0.5. s=9, 1: |z|=2 -> 2^-8 = 1/256.
+    expected = torch.tensor([1.0, 0.5, 0.5, 1 / 256, 1 / 256])
+    assert torch.allclose(y, expected, atol=1e-6)
 
 
 def test_centre_and_half_width_come_from_range():
@@ -35,9 +35,9 @@ def test_output_is_half_at_range_edges():
 
 def test_near_one_well_inside_near_zero_well_outside():
     bp = BandPass(low=3.0, high=7.0)
-    inside = bp(torch.tensor([[4.0], [5.0], [6.0]]))  # |z| <= 0.5 -> y >= 1/(1+1/64)
+    inside = bp(torch.tensor([[4.0], [5.0], [6.0]]))  # |z| <= 0.5 -> y >= 2^-0.125 > 0.9
     outside = bp(torch.tensor([[0.0], [10.0], [-5.0], [20.0]]))  # |z| >= 2.5 -> y < 0.005
-    assert (inside >= 64 / 65).all()
+    assert (inside > 0.9).all()
     assert (outside < 0.005).all()
 
 
@@ -57,7 +57,7 @@ def test_symmetric_about_centre():
 def test_bounded_between_zero_and_one():
     bp = BandPass(low=-1.0, high=1.0)
     y = bp(torch.linspace(-100, 100, 2001).unsqueeze(-1))
-    assert (y > 0).all() and (y <= 1).all()
+    assert (y >= 0).all() and (y <= 1).all()
 
 
 def test_monotone_rising_below_centre_falling_above():
@@ -92,6 +92,30 @@ def test_rejects_empty_range(low, high):
 def test_rejects_non_positive_p():
     with pytest.raises(ValueError, match="p"):
         BandPass(0.0, 1.0, p=0)
+
+
+def test_module_matches_function():
+    bp = BandPass(low=-2.0, high=6.0, p=3)
+    s = torch.linspace(-10, 14, 97)
+    assert torch.allclose(bp(s.unsqueeze(-1)), generalized_bell(s, 2.0, 4.0, 3), atol=1e-6)
+
+
+def test_does_not_change_its_input():
+    bp = BandPass(low=3.0, high=7.0)
+    x = torch.tensor([[1.0, 2.0], [9.0, 0.5]])
+    before = x.clone()
+    bp(x)
+    s = x.sum(-1)
+    generalized_bell(s, 5.0, 2.0, 3)
+    assert torch.equal(x, before) and torch.equal(s, before.sum(-1))
+
+
+def test_gradient_flows_to_input():
+    """Fixed unit, but an upstream learner can still train through it."""
+    bp = BandPass(low=3.0, high=7.0)
+    x = torch.tensor([[2.0, 4.0]], requires_grad=True)  # s = 6: above centre, y falling
+    bp(x).sum().backward()
+    assert x.grad is not None and (x.grad < 0).all()
 
 
 def test_bp_has_no_trainable_parameters():

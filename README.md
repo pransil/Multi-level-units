@@ -4,7 +4,7 @@ Simple ML units, built and tested one at a time:
 
 1. **Binary encoder (BE)**: output is a linear (weighted) sum of binary inputs. *(done)*
 2. Stair-step units. *(planned)*
-3. **Band-pass (BP)**: near 1 when the summed input is in a range, near 0 otherwise (generalized bell, p=3). *(done)*
+3. **Band-pass (BP)**: near 1 when the summed input is in a range, near 0 otherwise (generalized normal bell, p=3). *(done)*
 4. Out-of-range units: 0 when the summed input is in a range, else 1. *(planned)*
 
 ## Binary encoder
@@ -43,14 +43,18 @@ be(torch.tensor([0.0, 0.0, 1.0, 1.0]))  # tensor(3.)
 `multi_level_units/units/band_pass.py`
 
     s = sum_i x_i
-    y = 1 / (1 + |(s - c) / a|^(2p)),   c = (low + high) / 2,   a = (high - low) / 2,   p = 3
+    y = 2^(-|(s - c) / a|^p),   c = (low + high) / 2,   a = (high - low) / 2,   p = 3
 
-This is the generalized bell. It is 1 at the centre of the range, exactly 0.5 at `low` and `high`,
-and falls towards 0 outside; larger `p` gives sharper edges. With `low=3`, `high=7`:
+This is the generalized normal (generalized Gaussian) bell, scaled so that it is 1 at the centre
+of the range, exactly 0.5 at `low` and `high`, and falls quickly towards 0 outside; larger `p`
+gives sharper edges. It was chosen as the cheapest bell shape to compute (see PR 2). With `low=3`,
+`high=7`:
 
 | s   | 0      | 2      | 3   | 4      | 5   | 6      | 7   | 8      | 10     |
 |-----|--------|--------|-----|--------|-----|--------|-----|--------|--------|
-| y   | 0.0041 | 0.0807 | 0.5 | 0.9846 | 1.0 | 0.9846 | 0.5 | 0.0807 | 0.0041 |
+| y   | 0.0000 | 0.0964 | 0.5 | 0.9170 | 1.0 | 0.9170 | 0.5 | 0.0964 | 0.0000 |
+
+(0.0000 is rounded; at s=0 and s=10, y = 2^-15.6, about 2e-5.)
 
 ```python
 import torch
