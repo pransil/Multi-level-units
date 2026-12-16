@@ -1,0 +1,518 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" font-family="Helvetica,Arial,sans-serif" font-size="13" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c33"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#36c"/></marker></defs>
+<text x="800.0" y="28" text-anchor="middle" font-size="17" font-weight="bold">Sequence detectors (SDs) read memory units (MUs): SD-A = 0,1,2,3 and SD-B = 0,8,3,6,2,11</text>
+<circle cx="40" cy="315.0" r="18" fill="#eef" stroke="#447"/><text x="40" y="319.0" text-anchor="middle">x0</text>
+<line x1="58" y1="315.0" x2="128" y2="370.0" stroke="#555" marker-end="url(#a)"/>
+<text x="92" y="336.5" text-anchor="middle" fill="#a33">×1</text>
+<circle cx="40" cy="385.0" r="18" fill="#eef" stroke="#447"/><text x="40" y="389.0" text-anchor="middle">x1</text>
+<line x1="58" y1="385.0" x2="128" y2="403.0" stroke="#555" marker-end="url(#a)"/>
+<text x="92" y="388.0" text-anchor="middle" fill="#a33">×2</text>
+<circle cx="40" cy="455.0" r="18" fill="#eef" stroke="#447"/><text x="40" y="459.0" text-anchor="middle">x2</text>
+<line x1="58" y1="455.0" x2="128" y2="436.0" stroke="#555" marker-end="url(#a)"/>
+<text x="92" y="439.5" text-anchor="middle" fill="#a33">×4</text>
+<circle cx="40" cy="525.0" r="18" fill="#eef" stroke="#447"/><text x="40" y="529.0" text-anchor="middle">x3</text>
+<line x1="58" y1="525.0" x2="128" y2="469.0" stroke="#555" marker-end="url(#a)"/>
+<text x="92" y="491.0" text-anchor="middle" fill="#a33">×8</text>
+<rect x="130" y="360.0" width="70" height="120" rx="10" fill="#ffe9c7" stroke="#a70"/><text x="165" y="425.0" text-anchor="middle" font-weight="bold" font-size="15">BE</text>
+<line x1="200" y1="420.0" x2="243" y2="150" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="138" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="155" text-anchor="middle" font-weight="bold" font-size="12">BP0</text>
+<line x1="200" y1="420.0" x2="243" y2="186" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="174" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="191" text-anchor="middle" font-weight="bold" font-size="12">BP1</text>
+<line x1="200" y1="420.0" x2="243" y2="222" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="210" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="227" text-anchor="middle" font-weight="bold" font-size="12">BP2</text>
+<line x1="200" y1="420.0" x2="243" y2="258" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="246" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="263" text-anchor="middle" font-weight="bold" font-size="12">BP3</text>
+<line x1="200" y1="420.0" x2="243" y2="294" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="282" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="299" text-anchor="middle" font-weight="bold" font-size="12">BP4</text>
+<line x1="200" y1="420.0" x2="243" y2="330" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="318" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="335" text-anchor="middle" font-weight="bold" font-size="12">BP5</text>
+<line x1="200" y1="420.0" x2="243" y2="366" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="354" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="371" text-anchor="middle" font-weight="bold" font-size="12">BP6</text>
+<line x1="200" y1="420.0" x2="243" y2="402" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="390" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="407" text-anchor="middle" font-weight="bold" font-size="12">BP7</text>
+<line x1="200" y1="420.0" x2="243" y2="438" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="426" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="443" text-anchor="middle" font-weight="bold" font-size="12">BP8</text>
+<line x1="200" y1="420.0" x2="243" y2="474" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="462" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="479" text-anchor="middle" font-weight="bold" font-size="12">BP9</text>
+<line x1="200" y1="420.0" x2="243" y2="510" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="498" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="515" text-anchor="middle" font-weight="bold" font-size="12">BP10</text>
+<line x1="200" y1="420.0" x2="243" y2="546" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="534" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="551" text-anchor="middle" font-weight="bold" font-size="12">BP11</text>
+<line x1="200" y1="420.0" x2="243" y2="582" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="570" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="587" text-anchor="middle" font-weight="bold" font-size="12">BP12</text>
+<line x1="200" y1="420.0" x2="243" y2="618" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="606" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="623" text-anchor="middle" font-weight="bold" font-size="12">BP13</text>
+<line x1="200" y1="420.0" x2="243" y2="654" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="642" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="659" text-anchor="middle" font-weight="bold" font-size="12">BP14</text>
+<line x1="200" y1="420.0" x2="243" y2="690" stroke="#bbb" marker-end="url(#a)"/>
+<rect x="245" y="678" width="54" height="24" rx="5" fill="#dff3e4" stroke="#386"/><text x="272" y="695" text-anchor="middle" font-weight="bold" font-size="12">BP15</text>
+<text x="272" y="734" text-anchor="middle" font-weight="bold" fill="#286">BP column</text>
+<line x1="299" y1="420.0" x2="325" y2="420.0" stroke="#36c" stroke-width="3"/>
+<rect x="318" y="136" width="14" height="568" fill="#dde6fa" stroke="#36c"/>
+<line x1="325" y1="136" x2="325" y2="92" stroke="#36c" stroke-width="3"/><line x1="325" y1="92" x2="1486.0" y2="92" stroke="#36c" stroke-width="3"/>
+<rect x="265" y="42" width="150" height="30" rx="6" fill="#eef3ff" stroke="#36c"/><text x="340" y="62" text-anchor="middle" fill="#036">step counter n</text>
+<text x="425" y="62" fill="#36c">writes BP outputs into MC[n]; BP0 = 1 clears all MCs and sets n = 0</text>
+<line x1="325" y1="72" x2="325" y2="92" stroke="#36c" stroke-width="2"/>
+<line x1="384.0" y1="92" x2="384.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="384.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC0</text>
+<rect x="366.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="384.0" cy="150" r="10" fill="url(#none)" stroke="none"/>
+<circle cx="384.0" cy="150" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<path d="M384.0,140 A10,10 0 0,0 384.0,160 z" fill="#d9480f"/><path d="M384.0,140 A10,10 0 0,1 384.0,160 z" fill="#7048e8"/>
+<circle cx="384.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="384.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="384.0" y="734" text-anchor="middle" fill="#555" font-size="12">t0</text>
+<line x1="442.0" y1="92" x2="442.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="442.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC1</text>
+<rect x="424.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="442.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="186" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="442.0" cy="186" r="7" fill="#d9480f"/>
+<circle cx="442.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="438" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="442.0" cy="438" r="7" fill="#7048e8"/>
+<circle cx="442.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="442.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="442.0" y="734" text-anchor="middle" fill="#555" font-size="12">t1</text>
+<line x1="500.0" y1="92" x2="500.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="500.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC2</text>
+<rect x="482.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="500.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="222" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="500.0" cy="222" r="7" fill="#d9480f"/>
+<circle cx="500.0" cy="258" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="500.0" cy="258" r="7" fill="#7048e8"/>
+<circle cx="500.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="500.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="500.0" y="734" text-anchor="middle" fill="#555" font-size="12">t2</text>
+<line x1="558.0" y1="92" x2="558.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="558.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC3</text>
+<rect x="540.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="558.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="258" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="558.0" cy="258" r="7" fill="#d9480f"/>
+<circle cx="558.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="366" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="558.0" cy="366" r="7" fill="#7048e8"/>
+<circle cx="558.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="558.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="558.0" y="734" text-anchor="middle" fill="#555" font-size="12">t3</text>
+<line x1="616.0" y1="92" x2="616.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="616.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC4</text>
+<rect x="598.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="616.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="222" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="616.0" cy="222" r="7" fill="#7048e8"/>
+<circle cx="616.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="616.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="616.0" y="734" text-anchor="middle" fill="#555" font-size="12">t4</text>
+<line x1="674.0" y1="92" x2="674.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="674.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC5</text>
+<rect x="656.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="674.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="546" r="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="674.0" cy="546" r="7" fill="#7048e8"/>
+<circle cx="674.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="674.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="674.0" y="734" text-anchor="middle" fill="#555" font-size="12">t5</text>
+<line x1="732.0" y1="92" x2="732.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="732.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC6</text>
+<rect x="714.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="732.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="732.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="732.0" y="734" text-anchor="middle" fill="#555" font-size="12">t6</text>
+<line x1="790.0" y1="92" x2="790.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="790.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC7</text>
+<rect x="772.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="790.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="790.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="790.0" y="734" text-anchor="middle" fill="#555" font-size="12">t7</text>
+<line x1="848.0" y1="92" x2="848.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="848.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC8</text>
+<rect x="830.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="848.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="848.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="848.0" y="734" text-anchor="middle" fill="#555" font-size="12">t8</text>
+<line x1="906.0" y1="92" x2="906.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="906.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC9</text>
+<rect x="888.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="906.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="906.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="906.0" y="734" text-anchor="middle" fill="#555" font-size="12">t9</text>
+<line x1="964.0" y1="92" x2="964.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="964.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC10</text>
+<rect x="946.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="964.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="964.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="964.0" y="734" text-anchor="middle" fill="#555" font-size="12">t10</text>
+<line x1="1022.0" y1="92" x2="1022.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1022.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC11</text>
+<rect x="1004.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1022.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1022.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1022.0" y="734" text-anchor="middle" fill="#555" font-size="12">t11</text>
+<line x1="1080.0" y1="92" x2="1080.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1080.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC12</text>
+<rect x="1062.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1080.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1080.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1080.0" y="734" text-anchor="middle" fill="#555" font-size="12">t12</text>
+<line x1="1138.0" y1="92" x2="1138.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1138.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC13</text>
+<rect x="1120.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1138.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1138.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1138.0" y="734" text-anchor="middle" fill="#555" font-size="12">t13</text>
+<line x1="1196.0" y1="92" x2="1196.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1196.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC14</text>
+<rect x="1178.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1196.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1196.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1196.0" y="734" text-anchor="middle" fill="#555" font-size="12">t14</text>
+<line x1="1254.0" y1="92" x2="1254.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1254.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC15</text>
+<rect x="1236.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1254.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1254.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1254.0" y="734" text-anchor="middle" fill="#555" font-size="12">t15</text>
+<line x1="1312.0" y1="92" x2="1312.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1312.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC16</text>
+<rect x="1294.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1312.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1312.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1312.0" y="734" text-anchor="middle" fill="#555" font-size="12">t16</text>
+<line x1="1370.0" y1="92" x2="1370.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1370.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC17</text>
+<rect x="1352.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1370.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1370.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1370.0" y="734" text-anchor="middle" fill="#555" font-size="12">t17</text>
+<line x1="1428.0" y1="92" x2="1428.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1428.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC18</text>
+<rect x="1410.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1428.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1428.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1428.0" y="734" text-anchor="middle" fill="#555" font-size="12">t18</text>
+<line x1="1486.0" y1="92" x2="1486.0" y2="120" stroke="#36c" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="1486.0" y="132" text-anchor="middle" font-weight="bold" font-size="12">MC19</text>
+<rect x="1468.0" y="136" width="36" height="568" rx="6" fill="#f4f4f8" stroke="#99a"/>
+<circle cx="1486.0" cy="150" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="186" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="222" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="258" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="294" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="330" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="366" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="402" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="438" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="474" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="510" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="546" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="582" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="618" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="654" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<circle cx="1486.0" cy="690" r="10" fill="white" stroke="#889" stroke-width="1"/>
+<text x="1486.0" y="734" text-anchor="middle" fill="#555" font-size="12">t19</text>
+<text x="1512.0" y="155" fill="#555" font-size="12">MU row 0</text>
+<text x="1512.0" y="191" fill="#555" font-size="12">MU row 1</text>
+<text x="1512.0" y="227" fill="#555" font-size="12">MU row 2</text>
+<text x="1512.0" y="263" fill="#555" font-size="12">MU row 3</text>
+<text x="1512.0" y="299" fill="#555" font-size="12">MU row 4</text>
+<text x="1512.0" y="335" fill="#555" font-size="12">MU row 5</text>
+<text x="1512.0" y="371" fill="#555" font-size="12">MU row 6</text>
+<text x="1512.0" y="407" fill="#555" font-size="12">MU row 7</text>
+<text x="1512.0" y="443" fill="#555" font-size="12">MU row 8</text>
+<text x="1512.0" y="479" fill="#555" font-size="12">MU row 9</text>
+<text x="1512.0" y="515" fill="#555" font-size="12">MU row 10</text>
+<text x="1512.0" y="551" fill="#555" font-size="12">MU row 11</text>
+<text x="1512.0" y="587" fill="#555" font-size="12">MU row 12</text>
+<text x="1512.0" y="623" fill="#555" font-size="12">MU row 13</text>
+<text x="1512.0" y="659" fill="#555" font-size="12">MU row 14</text>
+<text x="1512.0" y="695" fill="#555" font-size="12">MU row 15</text>
+<rect x="347.0" y="868" width="230" height="64" rx="10" fill="white" stroke="#d9480f" stroke-width="2.5"/>
+<text x="462.0" y="892" text-anchor="middle" font-weight="bold" fill="#d9480f" font-size="15">SD-A: 0,1,2,3</text>
+<text x="462.0" y="912" text-anchor="middle" fill="#333" font-size="12">4 connections; fires when all 4 MUs = 1</text>
+<path d="M381.0,160 C381.0,778 367.0,798 367.0,868" fill="none" stroke="#d9480f" stroke-width="1.8" opacity="0.85"/>
+<circle cx="367.0" cy="868" r="3.5" fill="#d9480f"/>
+<path d="M439.0,196 C439.0,778 430.3333333333333,798 430.3333333333333,868" fill="none" stroke="#d9480f" stroke-width="1.8" opacity="0.85"/>
+<circle cx="430.3333333333333" cy="868" r="3.5" fill="#d9480f"/>
+<path d="M497.0,232 C497.0,778 493.6666666666667,798 493.6666666666667,868" fill="none" stroke="#d9480f" stroke-width="1.8" opacity="0.85"/>
+<circle cx="493.6666666666667" cy="868" r="3.5" fill="#d9480f"/>
+<path d="M555.0,268 C555.0,778 557.0,798 557.0,868" fill="none" stroke="#d9480f" stroke-width="3" opacity="0.85" stroke-dasharray="7,4"/>
+<circle cx="557.0" cy="868" r="3.5" fill="#d9480f"/>
+<line x1="577.0" y1="900" x2="617.0" y2="900" stroke="#d9480f" stroke-width="2" marker-end="url(#a)"/>
+<rect x="831.0" y="868" width="230" height="64" rx="10" fill="white" stroke="#7048e8" stroke-width="2.5"/>
+<text x="946.0" y="892" text-anchor="middle" font-weight="bold" fill="#7048e8" font-size="15">SD-B: 0,8,3,6,2,11</text>
+<text x="946.0" y="912" text-anchor="middle" fill="#333" font-size="12">6 connections; fires when all 6 MUs = 1</text>
+<path d="M387.0,160 C387.0,778 851.0,798 851.0,868" fill="none" stroke="#7048e8" stroke-width="1.8" opacity="0.85"/>
+<circle cx="851.0" cy="868" r="3.5" fill="#7048e8"/>
+<path d="M445.0,448 C445.0,778 889.0,798 889.0,868" fill="none" stroke="#7048e8" stroke-width="1.8" opacity="0.85"/>
+<circle cx="889.0" cy="868" r="3.5" fill="#7048e8"/>
+<path d="M503.0,268 C503.0,778 927.0,798 927.0,868" fill="none" stroke="#7048e8" stroke-width="1.8" opacity="0.85"/>
+<circle cx="927.0" cy="868" r="3.5" fill="#7048e8"/>
+<path d="M561.0,376 C561.0,778 965.0,798 965.0,868" fill="none" stroke="#7048e8" stroke-width="1.8" opacity="0.85"/>
+<circle cx="965.0" cy="868" r="3.5" fill="#7048e8"/>
+<path d="M619.0,232 C619.0,778 1003.0,798 1003.0,868" fill="none" stroke="#7048e8" stroke-width="1.8" opacity="0.85"/>
+<circle cx="1003.0" cy="868" r="3.5" fill="#7048e8"/>
+<path d="M677.0,556 C677.0,778 1041.0,798 1041.0,868" fill="none" stroke="#7048e8" stroke-width="1.8" opacity="0.85"/>
+<circle cx="1041.0" cy="868" r="3.5" fill="#7048e8"/>
+<line x1="1061.0" y1="900" x2="1101.0" y2="900" stroke="#7048e8" stroke-width="2" marker-end="url(#a)"/>
+<text x="347.0" y="954" fill="#d9480f" font-size="12">dashed = connection just added: SD-A was the</text>
+<text x="347.0" y="970" fill="#d9480f" font-size="12">SD for 0,1,2; MC3/MU 3 made it 0,1,2,3</text>
+<rect x="1224.0" y="868" width="210" height="64" rx="10" fill="white" stroke="#999" stroke-dasharray="6,4"/>
+<text x="1329.0" y="896" text-anchor="middle" fill="#777">new SDs created</text><text x="1329.0" y="914" text-anchor="middle" fill="#777">as needed</text>
+<text x="40" y="1008" fill="#333">Each SD connects to one MU per step of its sequence: value v at step n → MU row v in MC n. Both SDs share MC0 / MU 0 (every sequence starts with 0).</text>
+<text x="40" y="1028" fill="#333">Learning rule on each input (step n, value v): if an existing SD matches steps 0..n−1 of the current sequence and has no connection at step n, add a connection from MC n / MU v to it.</text>
+<text x="40" y="1048" fill="#333">Otherwise (no SD can be extended), create a new SD for the current sequence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMDE0OTE4NS04ZjFmLTQ1ZjQtYWZiYS05NmZjNTM2MWQzODMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOqj81XQFbV91RwSQLT5T70AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2OTQxNTRlMC04M2FjLTRjNzctYjhmNi02NGFmMDgxYTBmMmJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNotpvx1WjW67ygT9QZ2/1s7gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpWiWD4aReRwqrBhEdB13KcaemspfGvGKxWxMoNYzLBWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaF2j8YnZjT1J6pF2inAnXrcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIN9LPHXwmxh+cG37NR3AcfZCq1rGYxlwdo5gokCHbtiTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GbHSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmEwMTQ5MTg1LThmMWYtNDVmNC1hZmJhLTk2ZmM1MzYxZDM4My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhhZGJiODdkLWYxNTItNDM0YS05YjViLTczMzdjN2Y4ZTE3NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCClaJYPhpF5HCqsGER0HXcpxp6ayl8a8YrFbEyg1jMsFaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggq8/RKr3+eYDcdnlNB3stbOFcZBT4TuIbeIIsAE5sxdaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGbdhy0rTO/yEGUpCI9hw3qiiTSO6JdeEmHV6FaQAJrd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLLGJY/X6rOsy3Qk7Z+Oiu0UdpsH87CaQLMzW3390dHNb24EJcBwNXiH7uurFRysvE0gr3q+jZhVxQP/y8LAApg=</c2pa:manifest></metadata></svg>
