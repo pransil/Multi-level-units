@@ -146,3 +146,27 @@ def test_repeated_values(seq):
     sm.learn = False
     out = feed(sm, seq)
     assert out[0] > 0.9
+
+
+# Six sequences: four unique, plus a pair where one is a prefix of the other. Some repeat.
+U1, U2, U3, U4 = [0, 5, 1, 9], [0, 8, 3, 6, 2, 11], [0, 14, 13], [0, 2, 4, 6, 8, 10, 12]
+SHORT, LONG = [0, 3, 7], [0, 3, 7, 12, 15]
+STREAM = [U1, SHORT, U2, U1, LONG, U3, SHORT, U2, U4, LONG, U3, U1]
+
+
+def test_six_sequence_stream_assigns_each_sd_once():
+    sm = SequenceMemory()
+    feed(sm, [v for seq in STREAM for v in seq])
+    # SHORT came first, so its SD was later extended into LONG: 5 SDs, no duplicates.
+    assert [sd.sequence for sd in sm.sds] == [U1, LONG, U2, U3, U4]
+
+
+def test_six_sequence_stream_each_sd_fires_for_its_own_sequence():
+    sm = SequenceMemory()
+    feed(sm, [v for seq in STREAM for v in seq])
+    sm.learn = False
+    for i, seq in enumerate([U1, LONG, U2, U3, U4]):
+        out = feed(sm, seq)
+        assert out[i] > 0.9
+        assert (out[torch.arange(len(out)) != i] < 0.1).all()
+    assert feed(sm, SHORT).max() < 0.1  # prefix absorbed into LONG's SD (user's choice)
