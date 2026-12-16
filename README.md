@@ -4,7 +4,7 @@ Simple ML units, built and tested one at a time:
 
 1. **Binary encoder (BE)**: output is a linear (weighted) sum of binary inputs. *(done)*
 2. Stair-step units. *(planned)*
-3. In-range units: 1 when the summed input is in a range, else 0. *(planned)*
+3. **Band-pass (BP)**: near 1 when the summed input is in a range, near 0 otherwise (generalized bell, p=3). *(done)*
 4. Out-of-range units: 0 when the summed input is in a range, else 1. *(planned)*
 
 ## Binary encoder
@@ -37,6 +37,31 @@ be(torch.tensor([0.0, 0.0, 1.0, 1.0]))  # tensor(3.)
 - `n_bits` sets the width (default 4); the weights are always the place values for that width.
 - The weights are fixed, not learned.
 - Inputs must be 0 or 1, and the last dimension must be `n_bits` (a `ValueError` otherwise).
+
+## Band-pass
+
+`multi_level_units/units/band_pass.py`
+
+    s = sum_i x_i
+    y = 1 / (1 + |(s - c) / a|^(2p)),   c = (low + high) / 2,   a = (high - low) / 2,   p = 3
+
+This is the generalized bell. It is 1 at the centre of the range, exactly 0.5 at `low` and `high`,
+and falls towards 0 outside; larger `p` gives sharper edges. With `low=3`, `high=7`:
+
+| s   | 0      | 2      | 3   | 4      | 5   | 6      | 7   | 8      | 10     |
+|-----|--------|--------|-----|--------|-----|--------|-----|--------|--------|
+| y   | 0.0041 | 0.0807 | 0.5 | 0.9846 | 1.0 | 0.9846 | 0.5 | 0.0807 | 0.0041 |
+
+```python
+import torch
+from multi_level_units.units.band_pass import BandPass
+
+bp = BandPass(low=3.0, high=7.0)  # p=3
+bp(torch.tensor([1.0, 2.0, 2.0]))  # inputs sum to 5: tensor(1.)
+```
+
+- The unit sums its inputs over the last dimension; to feed it one number, give it shape `(..., 1)`.
+- The range and `p` are fixed, not learned. `low < high` and `p > 0` are required (`ValueError` otherwise).
 
 ## Commands
 
