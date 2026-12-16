@@ -86,6 +86,31 @@ net = OneHotDecoder(4)
 net(torch.tensor([1.0, 0.0, 1.0, 1.0])).argmax()  # tensor(11)
 ```
 
+## Sequence memory and sequence detectors (SDs)
+
+`multi_level_units/networks/sequence_memory.py`
+
+![Sequence detectors diagram](docs/sequence_detectors.svg)
+
+Each input goes through the one-hot decoder, and its 16 BP outputs are written into memory column
+MC[n] (16 memory units, MUs, per column), where n is the input's position in the current sequence.
+Input 0 (BP0 = 1) starts a new sequence and clears every MC. A sequence detector (SD) has one
+connection per step, from MU row v of MC n, and fires when all its connected MUs are 1.
+
+Learning after each input: if an SD's sequence starts with the current one, nothing changes; else
+the SD (longest, if several) whose sequence is the current one minus its last value gets one more
+connection; else a new SD is created. Inputs past MC19 are ignored until the next 0.
+
+```python
+from multi_level_units.networks.sequence_memory import SequenceMemory, bits
+
+sm = SequenceMemory()
+for seq in ([0, 1, 2], [0, 1, 2, 3], [0, 8, 3, 6, 2, 11]):
+    for v in seq:
+        out = sm.step(bits(v))
+[sd.sequence for sd in sm.sds]  # [[0, 1, 2, 3], [0, 8, 3, 6, 2, 11]]
+```
+
 ## Commands
 
 ```bash
